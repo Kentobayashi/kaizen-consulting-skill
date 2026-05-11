@@ -143,7 +143,7 @@ den Rollout iterativ nach Kaizen mit konkreten Übergangskriterien?
 
 ### Eval Score
 
-Tested with a custom-built evaluation framework:
+Tested with the [Claude Skills QA Framework](https://github.com/Kentobayashi/claude-skills-QA-framework) — an automated eval runner that tests trigger accuracy, output quality, false positives, and consistency via the Anthropic API.
 
 | Dimension | Score |
 |---|---|
@@ -152,6 +152,12 @@ Tested with a custom-built evaluation framework:
 | Output Quality | 4/5 |
 | Consistency | 5/5 |
 | **Total** | **19/20** |
+
+---
+
+## Related Projects
+
+- [claude-skills-QA-framework](https://github.com/Kentobayashi/claude-skills-QA-framework) — The automated QA framework used to evaluate this skill
 
 ---
 
